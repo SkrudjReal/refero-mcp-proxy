@@ -8,7 +8,7 @@
 [![Pull requests](https://img.shields.io/github/issues-pr/SkrudjReal/refero-mcp-proxy?style=for-the-badge&color=a5b4fc&labelColor=19152e)](https://github.com/SkrudjReal/refero-mcp-proxy/pulls)
 [![Stars](https://img.shields.io/github/stars/SkrudjReal/refero-mcp-proxy?style=for-the-badge&color=c4b5fd&labelColor=19152e)](https://github.com/SkrudjReal/refero-mcp-proxy/stargazers)
 [![Forks](https://img.shields.io/github/forks/SkrudjReal/refero-mcp-proxy?style=for-the-badge&color=a5b4fc&labelColor=19152e)](https://github.com/SkrudjReal/refero-mcp-proxy/forks)
-[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg?style=for-the-badge)](LICENSE)
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg?style=for-the-badge)](LICENSE)
 
 [Quick Start](#-quick-start) · [Dataset Mirror (Google Drive)](#-offline-dataset-mirror--download) · [Benchmarks](#-performance-benchmarks-local-mirror-vs-remote-api) · [Architecture & Engines](#-architecture--engines) · [Local CAS Storage](#-local-image-storage--reading-mechanism) · [Tools](#-tool-reference-14-tools) · [Setup Guide](docs/setup.md) · [Issues](https://github.com/SkrudjReal/refero-mcp-proxy/issues/new)
 
@@ -352,4 +352,4 @@ python test_server.py
 
 ## ✧ License
 
-This project is licensed under the [MIT License](LICENSE).
+This project is licensed under the [MIT + NO CLAUDE License (MITNC-1.0)](LICENSE).
